@@ -1,30 +1,30 @@
 class Vbox < Formula
   desc "Isolated dev environments with Claude Code built in"
   homepage "https://github.com/TomHoenderdos/vbox"
-  version "0.5.1"
+  version "0.5.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/TomHoenderdos/vbox/releases/download/v#{version}/vbox-darwin-arm64"
-      sha256 "28b67d69180b8a84566c587dcd41d8a5a436fe4c957f119759bc84646ec1ceaf"
+      sha256 "9fab4db8750000177293bed5ecc6b7f342d5065bf46f269fb8dd4e63777b33bc"
     end
 
     on_intel do
       url "https://github.com/TomHoenderdos/vbox/releases/download/v#{version}/vbox-darwin-amd64"
-      sha256 "c4cc8d6d191261a59de9ea62622e89882a1f70859b5dce04a99fd3ab8dfc5759"
+      sha256 "b161ffa06d0a70006139a985188f6e1516a0730b0283e2bee6bb12ccee21b0cf"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/TomHoenderdos/vbox/releases/download/v#{version}/vbox-linux-arm64"
-      sha256 "f5930469d76131224c8a01057231272a76427605899b8f7c3328aae431a052ed"
+      sha256 "cca448ed3c6de4ef7678a663cc7ad73a15fec52906b7e6204a562ebda072c7c2"
     end
 
     on_intel do
       url "https://github.com/TomHoenderdos/vbox/releases/download/v#{version}/vbox-linux-amd64"
-      sha256 "dad12ee7e88853c6dc89aeda5e151d2e1041138c559a2bdd92653e8104c18a23"
+      sha256 "b15e1302a0df65d327bb0062d3441a499df6a68415322fd7e55c03aa91810b96"
     end
   end
 
